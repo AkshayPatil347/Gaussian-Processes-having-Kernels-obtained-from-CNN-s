@@ -1,3 +1,5 @@
+https://www.researchgate.net/publication/415074502_Gaussian_Processes_for_Different_Architectures_of_Neural_Networks
+
 Four Cases are implemented ->
 
 Case 1 -> Lagrangian Trainable Kernel dependent on the input vector i.e. Forward 1 to 1 activation * Linear dot product or L2 between the x_i and x_j or both for i and j datapoints ...
